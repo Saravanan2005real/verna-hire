@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+react-app/node_modules/
+react-app/dist/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Build outputs
+dist/
+build/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Project specific exclusions (Reports and Backups)
+vanilla-backup/
+report.html
+report.txt
+project_presentation.html
+presentation_outline.md
+generate_presentation.py
+proposed_system_architecture.html
+system_architecture.html
+eslint-output.json
+final_errors.json
+lint-results.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class

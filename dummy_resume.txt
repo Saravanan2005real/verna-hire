@@ -1,0 +1,5 @@
+Name: John Doe
+Skills: React, Node.js, JavaScript, HTML, CSS.
+Experience: 3 years as a Frontend Developer.
+Project: E-commerce Website using React and Redux.
+Education: Bachelor of Computer Science.
